@@ -1,4 +1,4 @@
-# bsfont-linux-fix
+# BloodStrike fonts fix on Linux
 
 **English** | [Русский](README.ru.md) | [Español](README.es.md) | [العربية](README.ar.md) | [हिन्दी](README.hi.md) | [简体中文](README.zh-CN.md)
 
