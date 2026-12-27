@@ -1,4 +1,4 @@
-# bsfont-linux-fix
+# Linux 下 Blood Strike 字体修复
 
 [English](README.md) | [Русский](README.ru.md) | [Español](README.es.md) | [العربية](README.ar.md) | [हिन्दी](README.hi.md) | **简体中文**
 
