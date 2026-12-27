@@ -17,6 +17,11 @@
 
 不修改游戏文件，也不修改 Wine 代码。
 
+修复前：https://ibb.co/nsnw9VkR
+
+修复后：https://ibb.co/TqbmQ1f7
+
+
 ## 依赖
 
 - Python 3 和 fontTools
