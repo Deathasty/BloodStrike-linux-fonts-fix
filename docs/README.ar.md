@@ -19,6 +19,10 @@
 
 لا تُعدَّل ملفات اللعبة ولا شيفرة Wine.
 
+قبل: https://ibb.co/nsnw9VkR
+
+بعد: https://ibb.co/TqbmQ1f7
+
 ## المتطلبات
 
 - Python 3 و fontTools
