@@ -17,6 +17,10 @@ All math letters share the first half, `D835`, so the second half identifies the
 
 Neither game files nor Wine code are modified.
 
+Before: https://ibb.co/nsnw9VkR
+
+After: https://ibb.co/TqbmQ1f7
+
 ## Requirements
 
 - Python 3 and fontTools
