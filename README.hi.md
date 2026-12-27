@@ -1,4 +1,4 @@
-# bsfont-linux-fix
+# Linux पर Blood Strike फ़ॉन्ट फ़िक्स
 
 [English](README.md) | [Русский](README.ru.md) | [Español](README.es.md) | [العربية](README.ar.md) | **हिन्दी** | [简体中文](README.zh-CN.md)
 
