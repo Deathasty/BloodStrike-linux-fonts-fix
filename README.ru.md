@@ -1,4 +1,4 @@
-# BloodStrike font fix on Linux
+# BloodStrike исправление шрифтов на Linux
 
 [English](README.md) | **Русский** | [Español](README.es.md) | [العربية](README.ar.md) | [हिन्दी](README.hi.md) | [简体中文](README.zh-CN.md)
 
