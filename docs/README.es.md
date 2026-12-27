@@ -17,6 +17,11 @@ Todas las letras matemáticas comparten la primera mitad, `D835`, así que la se
 
 No se modifican los archivos del juego ni el código de Wine.
 
+Antes: https://ibb.co/nsnw9VkR
+
+Después: https://ibb.co/TqbmQ1f7
+
+
 ## Requisitos
 
 - Python 3 y fontTools
