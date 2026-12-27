@@ -1,4 +1,4 @@
-# bsfont-linux-fix
+# إصلاح خطوط Blood Strike على Linux
 
 [English](README.md) | [Русский](README.ru.md) | [Español](README.es.md) | **العربية** | [हिन्दी](README.hi.md) | [简体中文](README.zh-CN.md)
 
