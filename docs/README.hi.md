@@ -17,6 +17,11 @@ Linux पर Proton से चलाए गए **Blood Strike** में स्
 
 गेम की फ़ाइलें और Wine का कोड नहीं बदले जाते।
 
+पहले: https://ibb.co/nsnw9VkR
+
+बाद में: https://ibb.co/TqbmQ1f7
+
+
 ## ज़रूरतें
 
 - Python 3 और fontTools
