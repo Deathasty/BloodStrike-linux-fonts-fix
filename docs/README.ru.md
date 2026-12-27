@@ -17,6 +17,9 @@
 
 Файлы игры и код Wine не меняются.
 
+Было: https://ibb.co/nsnw9VkR
+Стало: https://ibb.co/TqbmQ1f7
+
 ## Что нужно
 
 - Python 3 и fontTools
